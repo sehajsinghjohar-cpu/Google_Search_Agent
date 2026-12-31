@@ -45,11 +45,10 @@ A real-time AI search assistant built with **Streamlit** and the **Google Gemini
 ## 📂 Project Structure
 
 ```text
-.
-├── app.py
+Google_Search_Agent/
+├── GoogleSearchAgent.py
 ├── requirements.txt
-├── README.md
-└── .env (optional)
+└── README.md
 ```
 
 ---
@@ -59,7 +58,7 @@ A real-time AI search assistant built with **Streamlit** and the **Google Gemini
 Launch the Streamlit app using:
 
 ```bash
-streamlit run app.py
+streamlit run GoogleSearchAgent.py
 ```
 
 ---
